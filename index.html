@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBNU HALDUN | Teacher, Web Developer & AI Enthusiast</title>
+    <meta name="description" content="Portfolio profesional [NAMA ANDA] - Teacher, Web Developer, AI Enthusiast, dan Digital Creator. Menampilkan karya project website, media pembelajaran AI, dan solusi digital.">
+    <meta name="keywords" content="Web Developer, AI Enthusiast, Portfolio, LKPD Digital, Pendidikan, HTML, CSS, JavaScript">
+    <meta name="author" content="[NAMA ANDA]">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="[NAMA ANDA] - Web Developer & AI Enthusiast Portfolio">
+    <meta property="og:description" content="Portfolio resmi karya website, AI tools, dan media pembelajaran digital.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS (Animate On Scroll) CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#060913',
+                            800: '#0b1120',
+                            700: '#111827',
+                            600: '#1e293b'
+                        },
+                        emerald: {
+                            accent: '#10b981',
+                            neon: '#00ff87',
+                            glow: '#059669'
+                        },
+                        gold: {
+                            accent: '#fbbf24',
+                            glow: '#f59e0b'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Utilities and Glassmorphism */
+        body {
+            background-color: #060913;
+            color: #f8fafc;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Modern Grid Pattern Background */
+        .bg-grid-pattern {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+
+        /* Glassmorphism Card Style */
+        .glass-card {
+            background: rgba(15, 23, 42, 0.65);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(16, 185, 129, 0.4);
+            box-shadow: 0 10px 30px -10px rgba(16, 185, 129, 0.2);
+        }
+
+        .glass-nav {
+            background: rgba(6, 9, 19, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* Neon & Gradient Text */
+        .gradient-text {
+            background: linear-gradient(135deg, #ffffff 0%, #10b981 50%, #00ff87 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gradient-gold-text {
+            background: linear-gradient(135deg, #ffffff 0%, #fbbf24 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Glowing Effects */
+        .glow-emerald {
+            box-shadow: 0 0 25px rgba(16, 185, 129, 0.3);
+        }
+
+        .glow-emerald-lg {
+            box-shadow: 0 0 50px rgba(16, 185, 129, 0.25);
+        }
+
+        /* Floating Animation */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-12px) rotate(2deg); }
+        }
+
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .animate-float-delayed {
+            animation: float 7s ease-in-out 2s infinite;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #060913;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e293b;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #10b981;
+        }
+
+        /* Prefers reduced motion accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+        /* Light Mode Theme Overrides */
+        body.light-mode {
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+
+        body.light-mode .bg-grid-pattern {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
+        }
+
+        body.light-mode .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            border-color: rgba(0, 0, 0, 0.08);
+            color: #1e293b;
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.06);
+        }
+
+        body.light-mode .glass-card:hover {
+            border-color: rgba(16, 185, 129, 0.5);
+            box-shadow: 0 10px 30px -10px rgba(16, 185, 129, 0.2);
+        }
+
+        body.light-mode .glass-nav {
+            background: rgba(248, 250, 252, 0.88);
+            border-bottom-color: rgba(0, 0, 0, 0.08);
+        }
+
+        body.light-mode .text-white {
+            color: #0f172a !important;
+        }
+
+        body.light-mode .text-slate-200,
+        body.light-mode .text-slate-300 {
+            color: #334155 !important;
+        }
+
+        body.light-mode .text-slate-400 {
+            color: #64748b !important;
+        }
+
+        body.light-mode .bg-navy-900,
+        body.light-mode .bg-navy-800\/40,
+        body.light-mode .bg-navy-800\/30 {
+            background-color: #f1f5f9 !important;
+        }
+
+        body.light-mode .bg-slate-950,
+        body.light-mode .bg-slate-900\/80,
+        body.light-mode .bg-slate-800\/80,
+        body.light-mode .bg-slate-800 {
+            background-color: #e2e8f0 !important;
+            color: #0f172a !important;
+        }
+
+        body.light-mode .border-slate-800,
+        body.light-mode .border-slate-800\/80,
+        body.light-mode .border-slate-800\/50,
+        body.light-mode .border-slate-700\/60,
+        body.light-mode .border-slate-700\/50 {
+            border-color: #cbd5e1 !important;
+        }
+
+        body.light-mode .gradient-text {
+            background: linear-gradient(135deg, #0f172a 0%, #059669 50%, #00ff87 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-grid-pattern relative text-slate-200">
+
+    <!-- Background Decorative Glow Orbs -->
+    <div class="fixed top-20 left-10 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+    <div class="fixed bottom-20 right-10 w-96 h-96 bg-emerald-400/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
+    <div class="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-500/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
+
+    <!-- NAVBAR SECTION -->
+    <header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 glass-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            
+            <!-- Logo / Brand Name -->
+            <!-- EDIT DI SINI: Ubah logo atau nama Anda -->
+            <a href="#home" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center text-slate-950 font-mono font-bold text-xl shadow-lg shadow-emerald-500/20 group-hover:scale-105 transition-transform">
+                    DEV
+                </div>
+                <span class="font-bold text-lg tracking-wide text-white group-hover:text-emerald-400 transition-colors">
+                    IBNU HALDUN<span class="text-emerald-400">.dev</span>
+                </span>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-slate-300">
+                <a href="#home" class="hover:text-emerald-400 transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-emerald-400 hover:after:w-full after:transition-all">Home</a>
+                <a href="#about" class="hover:text-emerald-400 transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-emerald-400 hover:after:w-full after:transition-all">About</a>
+                <a href="#skills" class="hover:text-emerald-400 transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-emerald-400 hover:after:w-full after:transition-all">Skills</a>
+                <a href="#projects" class="hover:text-emerald-400 transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-emerald-400 hover:after:w-full after:transition-all">Projects</a>
+                <a href="#journey" class="hover:text-emerald-400 transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-emerald-400 hover:after:w-full after:transition-all">Journey</a>
+                <a href="#contact" class="px-4 py-2 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500 hover:text-slate-950 transition-all font-semibold shadow-sm">Contact Me</a>
+            </nav>
+
+            <!-- Header Action Controls (Theme Toggle & Mobile Menu Button) -->
+            <div class="flex items-center gap-3">
+                <button id="theme-toggle-btn" class="p-2.5 rounded-xl glass-card border border-slate-700/60 text-amber-400 hover:scale-105 focus:outline-none transition-all shadow-sm flex items-center justify-center cursor-pointer" aria-label="Toggle Light/Dark Theme">
+                    <i class="fa-solid fa-sun text-lg" id="theme-icon"></i>
+                </button>
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/60 focus:outline-none" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars text-2xl" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden glass-nav border-t border-slate-800/80 px-6 py-6 transition-all">
+            <div class="flex flex-col gap-4 text-base font-medium">
+                <a href="#home" class="mobile-link text-slate-200 hover:text-emerald-400 py-2">Home</a>
+                <a href="#about" class="mobile-link text-slate-200 hover:text-emerald-400 py-2">About</a>
+                <a href="#skills" class="mobile-link text-slate-200 hover:text-emerald-400 py-2">Skills</a>
+                <a href="#projects" class="mobile-link text-slate-200 hover:text-emerald-400 py-2">Projects</a>
+                <a href="#journey" class="mobile-link text-slate-200 hover:text-emerald-400 py-2">Journey</a>
+                <a href="#contact" class="mobile-link px-4 py-2.5 rounded-lg bg-emerald-500 text-slate-950 font-bold text-center mt-2">Contact Me</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="min-h-screen pt-28 md:pt-36 pb-16 flex items-center relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Left Hero Text Content -->
+                <div class="lg:col-span-7 flex flex-col items-start" data-aos="fade-right" data-aos-duration="1000">
+                    
+                    <!-- Badge Header -->
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs sm:text-sm font-mono mb-6">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Available for Projects & Tech Collaborations
+                    </div>
+
+                    <!-- Main Greeting & Name -->
+                    <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-4 leading-tight">
+                        Halo, Saya <br/>
+                        <!-- EDIT DI SINI: Ubah Nama Anda -->
+                        <span class="gradient-text">IBNU HALDUN</span>
+                    </h1>
+
+                    <!-- Professional Roles Banner -->
+                    <div class="flex flex-wrap items-center gap-2 text-sm sm:text-base font-mono text-emerald-400/90 mb-6 font-semibold">
+                        <!-- EDIT DI SINI: Role / Profesi Anda -->
+                        <span>Teacher</span>
+                        <span class="text-slate-600">•</span>
+                        <span>Web Developer</span>
+                        <span class="text-slate-600">•</span>
+                        <span>AI Enthusiast</span>
+                        <span class="text-slate-600">•</span>
+                        <span>Digital Creator</span>
+                    </div>
+
+                    <!-- Short Bio -->
+                    <!-- EDIT DI SINI: Deskripsi Profil singkat Anda -->
+                    <p class="text-slate-400 text-base sm:text-lg max-w-2xl mb-8 leading-relaxed">
+                        Saya adalah seorang pendidik dan developer yang berfokus pada pengembangan website, media pembelajaran digital, dan solusi berbasis AI untuk membantu menciptakan pengalaman belajar yang lebih modern dan efisien.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-wrap gap-4 w-full sm:w-auto">
+                        <a href="#projects" class="px-7 py-3.5 rounded-xl bg-gradient-to-r from-emerald-500 to-emerald-600 text-slate-950 font-bold text-base hover:from-emerald-400 hover:to-emerald-500 transition-all transform hover:-translate-y-0.5 shadow-lg shadow-emerald-500/25 flex items-center justify-center gap-2 group">
+                            <span>Lihat Project</span>
+                            <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="#about" class="px-7 py-3.5 rounded-xl glass-card text-slate-200 font-semibold text-base hover:bg-slate-800/80 hover:text-emerald-400 transition-all border border-slate-700/60 flex items-center justify-center gap-2">
+                            <span>Tentang Saya</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Tech Stack Badges -->
+                    <div class="mt-12 pt-8 border-t border-slate-800/80 w-full flex items-center gap-6 text-slate-400">
+                        <span class="text-xs uppercase font-mono tracking-wider text-slate-500">Tech Stack:</span>
+                        <div class="flex items-center gap-5 text-xl">
+                            <i class="fa-brands fa-html5 hover:text-orange-500 transition-colors" title="HTML5"></i>
+                            <i class="fa-brands fa-css3-alt hover:text-blue-500 transition-colors" title="CSS3"></i>
+                            <i class="fa-brands fa-js hover:text-yellow-400 transition-colors" title="JavaScript"></i>
+                            <i class="fa-brands fa-github hover:text-white transition-colors" title="GitHub"></i>
+                            <i class="fa-solid fa-robot hover:text-emerald-400 transition-colors" title="AI Tools"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Hero Visual Showcase -->
+                <div class="lg:col-span-5 relative flex justify-center" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="relative w-73 sm:w-81 md:w-95 aspect-square">
+                        
+                        <!-- Glowing Radial Gradient Ring -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-emerald-500 to-emerald-300 rounded-3xl blur-2xl opacity-30 animate-pulse"></div>
+
+                        <!-- Main Profile Canvas Glass Card -->
+                        <div class="relative w-full h-full rounded-3xl overflow-hidden glass-card border-2 border-emerald-500/30 p-3 shadow-2xl">
+                            <!-- EDIT DI SINI: Ubah URL Foto Profil Anda -->
+                            <img src="https://lh3.googleusercontent.com/d/1pGgkb1645ZL-R8YaeETiBR_iL_vtmG_r" 
+                                 alt="Foto Profil [NAMA ANDA]" 
+                                 class="w-full h-full object-cover rounded-2xl  transition-all duration-500"
+                                 onerror="this.src='https://placehold.co/600x600/0f172a/10b981?text=PROFILE+PHOTO'">
+                            <!-- <img src="https://lh3.googleusercontent.com/d/1pGgkb1645ZL-R8YaeETiBR_iL_vtmG_r" alt=""> -->
+
+
+
+                        </div>
+
+                        <!-- Floating Glass Badge 1: Web Dev -->
+                        <div class="absolute -bottom-5 -left-6 glass-card px-4 py-3 rounded-2xl flex items-center gap-3 border border-emerald-500/30 shadow-xl animate-float">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400">Specialist</p>
+                                <p class="text-sm font-bold text-white">Web Developer</p>
+                            </div>
+                        </div>
+
+                        <!-- Floating Glass Badge 2: AI Prompt -->
+                        <div class="absolute -top-4 -right-6 glass-card px-4 py-3 rounded-2xl flex items-center gap-3 border border-gold-accent/30 shadow-xl animate-float-delayed">
+                            <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400">AI Integration</p>
+                                <p class="text-sm font-bold text-white">Prompt Engineer</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about" class="py-24 relative border-t border-slate-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <h2 class="text-xs font-mono font-bold tracking-widest text-emerald-400 uppercase mb-2">// GET TO KNOW ME</h2>
+                <p class="text-3xl sm:text-4xl font-extrabold text-white">Tentang Saya</p>
+                <div class="w-16 h-1 bg-emerald-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Two Column Layout -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Column 1: Image / Detail Highlight -->
+                <div class="lg:col-span-5" data-aos="fade-right" data-aos-duration="800">
+                    <div class="glass-card p-6 sm:p-8 rounded-3xl relative overflow-hidden border border-slate-800">
+                        <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-emerald-500/10 rounded-full blur-2xl"></div>
+                        
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-emerald-500/20 flex items-center justify-center text-emerald-400 text-2xl font-bold">
+                                <i class="fa-solid fa-user-astronaut"></i>
+                            </div>
+                            <div>
+                                <!-- EDIT DI SINI: Nama dan Gelar Anda -->
+                                <h3 class="text-xl font-bold text-white">IBNU HALDUN</h3>
+                                <p class="text-sm text-emerald-400 font-mono">Pendidik & Web Creator</p>
+                            </div>
+                        </div>
+
+                        <!-- EDIT DI SINI: Rincian Fokus Pekerjaan -->
+                        <ul class="space-y-3 text-sm text-slate-300">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-emerald-400 mt-1"></i>
+                                <span><strong>Fokus Utama:</strong> Pengembangan Website Edukasi & Sistem AI</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-emerald-400 mt-1"></i>
+                                <span><strong>Minat Teknologi:</strong> Prompt Engineering, GenAI, Front-End UI/UX</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-emerald-400 mt-1"></i>
+                                <span><strong>Visi:</strong> Mendorong Digitalisasi Pembelajaran Sekolah & Publik</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Column 2: Bio Text & Stat Counters -->
+                <div class="lg:col-span-7" data-aos="fade-left" data-aos-duration="800">
+                    <!-- EDIT DI SINI: Paragraf Deskripsi Tentang Saya -->
+                    <h3 class="text-2xl font-bold text-white mb-4">
+                        Menghubungkan Dunia <span class="gradient-text">Pendidikan</span> dan <span class="gradient-text">Teknologi Masa Depan</span>
+                    </h3>
+                    <p class="text-slate-300 leading-relaxed mb-6">
+                        Sebagai seorang pendidik dan pengembang web, saya mendedikasikan waktu untuk merancang alat digital yang tidak hanya fungsional tetapi juga mempermudah proses belajar dan mengajar. Saya aktif dalam mengeksplorasi integrasi kecerdasan buatan (AI) guna menghadirkan inovasi praktis, seperti generator prompt otomatis untuk pembuatan Lembar Kerja Peserta Didik (LKPD).
+                    </p>
+                    <p class="text-slate-400 leading-relaxed mb-8">
+                        Dengan kombinasi keterampilan coding modern, pemahaman kurikulum pembelajaran, dan adaptasi AI, saya siap berkolaborasi dalam menciptakan solusi web interaktif berkualitas tinggi.
+                    </p>
+
+                    <!-- Achievement / Stats Cards -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                        <div class="glass-card p-4 rounded-2xl text-center border border-slate-800/80">
+                            <p class="text-3xl sm:text-4xl font-extrabold text-emerald-400 font-mono counter" data-target="10">0</p>
+                            <p class="text-xs text-slate-400 mt-1 font-medium">Total Project</p>
+                        </div>
+                        <div class="glass-card p-4 rounded-2xl text-center border border-slate-800/80">
+                            <p class="text-3xl sm:text-4xl font-extrabold text-emerald-400 font-mono counter" data-target="3">0</p>
+                            <p class="text-xs text-slate-400 mt-1 font-medium">Website Aktif</p>
+                        </div>
+                        <div class="glass-card p-4 rounded-2xl text-center border border-slate-800/80">
+                            <p class="text-3xl sm:text-4xl font-extrabold text-amber-400 font-mono counter" data-target="5">0</p>
+                            <p class="text-xs text-slate-400 mt-1 font-medium">AI Tools Dev</p>
+                        </div>
+                        <div class="glass-card p-4 rounded-2xl text-center border border-slate-800/80">
+                            <p class="text-3xl sm:text-4xl font-extrabold text-emerald-400 font-mono counter" data-target="100">0</p>
+                            <p class="text-xs text-slate-400 mt-1 font-medium">Edukasi %</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="py-24 relative bg-navy-800/40 border-t border-slate-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <h2 class="text-xs font-mono font-bold tracking-widest text-emerald-400 uppercase mb-2">// CAPABILITIES</h2>
+                <p class="text-3xl sm:text-4xl font-extrabold text-white">Skills & Expertise</p>
+                <div class="w-16 h-1 bg-emerald-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Skills Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Category 1: Web Development -->
+                <div class="glass-card p-6 rounded-3xl transition-all duration-300 hover:-translate-y-2 border border-slate-800" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-4">Web Development</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">HTML5</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">CSS3</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">JavaScript</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">Responsive Design</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">UI/UX Layout</span>
+                    </div>
+                </div>
+
+                <!-- Category 2: AI & Prompt Engineering -->
+                <div class="glass-card p-6 rounded-3xl transition-all duration-300 hover:-translate-y-2 border border-slate-800" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-4">AI & Prompt Engineering</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">Prompt Generator</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">Prompt Engineering</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">AI Integration</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">LLM Workflows</span>
+                    </div>
+                </div>
+
+                <!-- Category 3: Educational Tech -->
+                <div class="glass-card p-6 rounded-3xl transition-all duration-300 hover:-translate-y-2 border border-slate-800" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 rounded-2xl bg-blue-500/20 text-blue-400 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-4">Education Tech</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">Media Pembelajaran</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">LKPD Digital</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">Interactive Quiz</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">School Portals</span>
+                    </div>
+                </div>
+
+                <!-- Category 4: Tools & Workflows -->
+                <div class="glass-card p-6 rounded-3xl transition-all duration-300 hover:-translate-y-2 border border-slate-800" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-12 h-12 rounded-2xl bg-purple-500/20 text-purple-400 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-toolbox"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-4">Tools & Ecosystem</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">GitHub</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">VS Code</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">Gemini AI</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-800/80 text-slate-300 text-xs font-mono border border-slate-700/50">Canva</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PROJECT SECTION -->
+    <section class="py-20 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="glass-card rounded-3xl p-8 sm:p-12 border-2 border-emerald-500/30 relative overflow-hidden glow-emerald-lg" data-aos="zoom-in" data-aos-duration="1000">
+                <!-- Highlight Ribbon Tag -->
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 font-mono text-xs font-bold mb-6 border border-amber-500/30">
+                    <i class="fa-solid fa-star text-amber-400"></i> FEATURED PROJECT
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    
+                    <!-- Left: Featured Image Preview -->
+                    <div class="lg:col-span-7 relative group">
+                        <div class="overflow-hidden rounded-2xl border border-slate-700/80 bg-slate-950">
+                            <!-- EDIT DI SINI: URL Preview Featured Project -->
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1000&q=80" 
+                                 alt="AI Prompt Generator LKPD Preview" 
+                                 class="w-full h-80 sm:h-96 object-cover transform group-hover:scale-105 transition-transform duration-700"
+                                 onerror="this.src='https://placehold.co/800x500/0f172a/10b981?text=AI+PROMPT+GENERATOR+LKPD'">
+                        </div>
+                    </div>
+
+                    <!-- Right: Featured Details -->
+                    <div class="lg:col-span-5 flex flex-col justify-center">
+                        <div class="flex items-center gap-2 mb-2 font-mono text-xs text-emerald-400">
+                            <span>AI</span> • <span>Education</span> • <span>Prompt Tool</span>
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-bold text-white mb-4">
+                            AI Prompt Generator – LKPD Digital
+                        </h3>
+                        <!-- EDIT DI SINI: Deskripsi Featured Project -->
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+                            Website AI Prompt Generator yang dirancang secara khusus untuk membantu para guru membuat prompt terstruktur dan efektif guna menghasilkan LKPD (Lembar Kerja Peserta Didik) berbasis AI secara instan.
+                        </p>
+
+                        <!-- Key Features Bullets -->
+                        <div class="space-y-2 mb-8 text-sm text-slate-300">
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                                <span>Formulir Parameter Terstruktur (Mata Pelajaran, Kelas, Topik)</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                                <span>Output Prompt Kompatibel dengan Gemini & ChatGPT</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                                <span>Fitur Copy Prompt 1-Klik Mudah Digunakan</span>
+                            </div>
+                        </div>
+
+                        <!-- Tech Stack Pills -->
+                        <div class="flex flex-wrap gap-2 mb-8">
+                            <span class="px-3 py-1 rounded-md bg-emerald-500/10 text-emerald-400 text-xs font-mono border border-emerald-500/20">HTML5</span>
+                            <span class="px-3 py-1 rounded-md bg-emerald-500/10 text-emerald-400 text-xs font-mono border border-emerald-500/20">CSS3</span>
+                            <span class="px-3 py-1 rounded-md bg-emerald-500/10 text-emerald-400 text-xs font-mono border border-emerald-500/20">JavaScript</span>
+                            <span class="px-3 py-1 rounded-md bg-amber-500/10 text-amber-300 text-xs font-mono border border-amber-500/20">AI Prompting</span>
+                        </div>
+
+                        <!-- EDIT DI SINI: URL Project AI Prompt Generator -->
+                        <a href="https://LINK-PROJECT-AI-PROMPT-GENERATOR.com" target="_blank" rel="noopener noreferrer" 
+                           class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-500 text-slate-950 font-bold hover:bg-emerald-400 transition-all shadow-lg shadow-emerald-500/20 w-full sm:w-auto">
+                            <span>Kunjungi Project</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ALL PROJECTS SECTION -->
+    <section id="projects" class="py-24 relative border-t border-slate-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-12" data-aos="fade-up">
+                <h2 class="text-xs font-mono font-bold tracking-widest text-emerald-400 uppercase mb-2">// PORTFOLIO SHOWCASE</h2>
+                <p class="text-3xl sm:text-4xl font-extrabold text-white">Project Saya</p>
+                <p class="text-slate-400 text-sm mt-2">Beberapa project digital yang telah saya kembangkan.</p>
+                <div class="w-16 h-1 bg-emerald-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Category Filter Buttons -->
+            <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active px-5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/20" data-filter="all">
+                    All Projects
+                </button>
+                <button class="filter-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-400 hover:text-white glass-card border border-slate-800 hover:border-emerald-500/40 transition-all" data-filter="ai">
+                    AI
+                </button>
+                <button class="filter-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-400 hover:text-white glass-card border border-slate-800 hover:border-emerald-500/40 transition-all" data-filter="education">
+                    Education
+                </button>
+                <button class="filter-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-400 hover:text-white glass-card border border-slate-800 hover:border-emerald-500/40 transition-all" data-filter="website">
+                    Website
+                </button>
+                <button class="filter-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-400 hover:text-white glass-card border border-slate-800 hover:border-emerald-500/40 transition-all" data-filter="lsp">
+                    LSP
+                </button>
+            </div>
+
+            <!-- Project Cards Grid Container -->
+            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- PROJECT CARD 1 -->
+                <div class="project-card glass-card rounded-3xl overflow-hidden border border-slate-800 flex flex-col group transition-all duration-300 hover:-translate-y-2 hover:border-emerald-500/40" 
+                     data-category="ai education" data-aos="fade-up" data-aos-delay="100">
+                    <!-- Image Preview -->
+                    <div class="relative overflow-hidden h-52 bg-slate-950">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80" 
+                             alt="AI Prompt Generator LKPD" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                             onerror="this.src='https://placehold.co/600x400/0f172a/10b981?text=AI+PROMPT+GENERATOR'">
+                        <div class="absolute top-4 left-4 flex gap-2">
+                            <span class="px-2.5 py-1 rounded-md bg-slate-900/80 backdrop-blur-md text-emerald-400 text-xs font-mono font-bold border border-emerald-500/30">AI</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-900/80 backdrop-blur-md text-amber-400 text-xs font-mono font-bold border border-amber-500/30">Education</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Content Details -->
+                    <!-- EDIT DI SINI: Informasi Project 1 -->
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-white group-hover:text-emerald-400 transition-colors mb-2">
+                                AI Prompt Generator – LKPD
+                            </h3>
+                            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                                Website AI Prompt Generator yang dirancang untuk membantu guru membuat prompt secara lebih cepat dan terstruktur untuk menghasilkan LKPD (Lembar Kerja Peserta Didik).
+                            </p>
+                        </div>
+                        
+                        <div>
+                            <!-- Tech Stack -->
+                            <div class="flex flex-wrap gap-1.5 mb-6">
+                                <span class="px-2.5 py-0.5 rounded text-[11px] font-mono bg-slate-800 text-slate-300">HTML</span>
+                                <span class="px-2.5 py-0.5 rounded text-[11px] font-mono bg-slate-800 text-slate-300">CSS</span>
+                                <span class="px-2.5 py-0.5 rounded text-[11px] font-mono bg-slate-800 text-slate-300">JavaScript</span>
+                                <span class="px-2.5 py-0.5 rounded text-[11px] font-mono bg-slate-800 text-slate-300">AI</span>
+                            </div>
+                            
+                            <!-- EDIT DI SINI: Link Project 1 -->
+                            <a href="https://LINK-PROJECT-AI-PROMPT-GENERATOR.com" target="_blank" rel="noopener noreferrer" 
+                               class="w-full py-2.5 rounded-xl bg-slate-800/80 hover:bg-emerald-500 hover:text-slate-950 text-slate-200 text-sm font-semibold transition-all border border-slate-700/50 flex items-center justify-center gap-2 group/btn">
+                                <span>Lihat Project</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs group-hover/btn:translate-x-0.5 transition-transform"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT CARD 2 -->
+                <div class="project-card glass-card rounded-3xl overflow-hidden border border-slate-800 flex flex-col group transition-all duration-300 hover:-translate-y-2 hover:border-emerald-500/40" 
+                     data-category="website education" data-aos="fade-up" data-aos-delay="200">
+                    <!-- Image Preview -->
+                    <div class="relative overflow-hidden h-52 bg-slate-950">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" 
+                             alt="Website Sekolah Modern" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                             onerror="this.src='https://placehold.co/600x400/0f172a/10b981?text=WEBSITE+SEKOLAH'">
+                        <div class="absolute top-4 left-4 flex gap-2">
+                            <span class="px-2.5 py-1 rounded-md bg-slate-900/80 backdrop-blur-md text-emerald-400 text-xs font-mono font-bold border border-emerald-500/30">Website</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-900/80 backdrop-blur-md text-amber-400 text-xs font-mono font-bold border border-amber-500/30">Education</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Content Details -->
+                    <!-- EDIT DI SINI: Informasi Project 2 -->
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-white group-hover:text-emerald-400 transition-colors mb-2">
+                                Website Sekolah Modern
+                            </h3>
+                            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                                Website profil sekolah modern yang menyediakan informasi sekolah, berita, program keahlian, fasilitas, galeri kegiatan, dan informasi akademik terpadu.
+                            </p>
+                        </div>
+                        
+                        <div>
+                            <!-- Tech Stack -->
+                            <div class="flex flex-wrap gap-1.5 mb-6">
+                                <span class="px-2.5 py-0.5 rounded text-[11px] font-mono bg-slate-800 text-slate-300">HTML</span>
+                                <span class="px-2.5 py-0.5 rounded text-[11px] font-mono bg-slate-800 text-slate-300">CSS</span>
+                                <span class="px-2.5 py-0.5 rounded text-[11px] font-mono bg-slate-800 text-slate-300">JavaScript</span>
+                            </div>
+                            
+                            <!-- EDIT DI SINI: Link Project 2 -->
+                            <a href="https://LINK-WEBSITE-SEKOLAH.com" target="_blank" rel="noopener noreferrer" 
+                               class="w-full py-2.5 rounded-xl bg-slate-800/80 hover:bg-emerald-500 hover:text-slate-950 text-slate-200 text-sm font-semibold transition-all border border-slate-700/50 flex items-center justify-center gap-2 group/btn">
+                                <span>Lihat Project</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs group-hover/btn:translate-x-0.5 transition-transform"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT CARD 3 -->
+                <div class="project-card glass-card rounded-3xl overflow-hidden border border-slate-800 flex flex-col group transition-all duration-300 hover:-translate-y-2 hover:border-emerald-500/40" 
+                     data-category="website lsp education" data-aos="fade-up" data-aos-delay="300">
+                    <!-- Image Preview -->
+                    <div class="relative overflow-hidden h-52 bg-slate-950">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" 
+                             alt="Website LSP Professional" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                             onerror="this.src='https://placehold.co/600x400/0f172a/10b981?text=WEBSITE+LSP'">
+                        <div class="absolute top-4 left-4 flex gap-2">
+                            <span class="px-2.5 py-1 rounded-md bg-slate-900/80 backdrop-blur-md text-emerald-400 text-xs font-mono font-bold border border-emerald-500/30">LSP</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-900/80 backdrop-blur-md text-blue-400 text-xs font-mono font-bold border border-blue-500/30">Website</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Content Details -->
+                    <!-- EDIT DI SINI: Informasi Project 3 -->
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-white group-hover:text-emerald-400 transition-colors mb-2">
+                                Website LSP Professional
+                            </h3>
+                            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                                Website Lembaga Sertifikasi Profesi (LSP) dengan tampilan profesional yang menyediakan informasi profil LSP, skema sertifikasi, asesor, dan jadwal ujian.
+                            </p>
+                        </div>
+                        
+                        <div>
+                            <!-- Tech Stack -->
+                            <div class="flex flex-wrap gap-1.5 mb-6">
+                                <span class="px-2.5 py-0.5 rounded text-[11px] font-mono bg-slate-800 text-slate-300">HTML</span>
+                                <span class="px-2.5 py-0.5 rounded text-[11px] font-mono bg-slate-800 text-slate-300">CSS</span>
+                                <span class="px-2.5 py-0.5 rounded text-[11px] font-mono bg-slate-800 text-slate-300">JavaScript</span>
+                            </div>
+                            
+                            <!-- EDIT DI SINI: Link Project 3 -->
+                            <a href="https://LINK-WEBSITE-LSP.com" target="_blank" rel="noopener noreferrer" 
+                               class="w-full py-2.5 rounded-xl bg-slate-800/80 hover:bg-emerald-500 hover:text-slate-950 text-slate-200 text-sm font-semibold transition-all border border-slate-700/50 flex items-center justify-center gap-2 group/btn">
+                                <span>Lihat Project</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs group-hover/btn:translate-x-0.5 transition-transform"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MY JOURNEY TIMELINE SECTION -->
+    <section id="journey" class="py-24 relative bg-navy-800/30 border-t border-slate-800/50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <h2 class="text-xs font-mono font-bold tracking-widest text-emerald-400 uppercase mb-2">// EXPERIENCE ROADMAP</h2>
+                <p class="text-3xl sm:text-4xl font-extrabold text-white">My Journey</p>
+                <div class="w-16 h-1 bg-emerald-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Vertical Timeline Wrapper -->
+            <div class="relative border-l-2 border-slate-800 ml-4 sm:ml-32 space-y-12">
+                
+                <!-- TIMELINE ITEM 1 -->
+                <!-- EDIT DI SINI: Timeline Tahun 2024 -->
+                <div class="relative pl-8 sm:pl-10 group" data-aos="fade-up" data-aos-delay="100">
+                    <!-- Dot Marker -->
+                    <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-900 border-2 border-emerald-400 group-hover:scale-125 transition-transform"></div>
+                    
+                    <!-- Year Badge (Absolute Left on Desktop) -->
+                    <div class="sm:absolute sm:-left-32 sm:top-1 text-xs font-mono font-bold text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full border border-emerald-500/20 inline-block mb-2 sm:mb-0">
+                        2024
+                    </div>
+
+                    <div class="glass-card p-6 rounded-2xl border border-slate-800/80">
+                        <h3 class="text-lg font-bold text-white mb-2">Mulai Mengembangkan Media Pembelajaran Digital</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Mulai berfokus pada integrasi teknologi web dasar untuk kebutuhan pembelajaran interaktif sekolah, membuat kuis digital, serta media modul online.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- TIMELINE ITEM 2 -->
+                <!-- EDIT DI SINI: Timeline Tahun 2025 -->
+                <div class="relative pl-8 sm:pl-10 group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-900 border-2 border-emerald-400 group-hover:scale-125 transition-transform"></div>
+                    
+                    <div class="sm:absolute sm:-left-32 sm:top-1 text-xs font-mono font-bold text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full border border-emerald-500/20 inline-block mb-2 sm:mb-0">
+                        2025
+                    </div>
+
+                    <div class="glass-card p-6 rounded-2xl border border-slate-800/80">
+                        <h3 class="text-lg font-bold text-white mb-2">Mengembangkan Berbagai Website Pendidikan & Instansi</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Memperluas jangkauan project dengan merancang website profil sekolah lengkap, platform LSP, serta meningkatkan kemampuan UI/UX website responsif.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- TIMELINE ITEM 3 -->
+                <!-- EDIT DI SINI: Timeline Tahun 2026 -->
+                <div class="relative pl-8 sm:pl-10 group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-400 glow-emerald group-hover:scale-125 transition-transform"></div>
+                    
+                    <div class="sm:absolute sm:-left-32 sm:top-1 text-xs font-mono font-bold text-slate-950 bg-emerald-400 px-3 py-1 rounded-full inline-block mb-2 sm:mb-0">
+                        2026
+                    </div>
+
+                    <div class="glass-card p-6 rounded-2xl border border-emerald-500/30">
+                        <h3 class="text-lg font-bold text-white mb-2">Mengembangkan Project Berbasis AI & Solution Tools</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Fokus utama pada inovasi GenAI, Prompt Engineering terstruktur untuk pembuatan LKPD otomatis, serta portal web developer profesional.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-24 relative border-t border-slate-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="glass-card rounded-3xl p-8 sm:p-14 border border-slate-800 text-center max-w-4xl mx-auto relative overflow-hidden" data-aos="zoom-in" data-aos-duration="800">
+                
+                <div class="w-16 h-16 rounded-2xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-3xl mx-auto mb-6">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </div>
+
+                <h2 class="text-3xl sm:text-5xl font-extrabold text-white mb-4">Mari Terhubung</h2>
+                
+                <!-- EDIT DI SINI: Subtitle Kontak Anda -->
+                <p class="text-slate-300 text-base sm:text-lg max-w-xl mx-auto mb-10 leading-relaxed">
+                    Tertarik untuk berkolaborasi, membuat website pendidikan, atau ingin berkonsultasi seputar integrasi AI? Silakan hubungi saya melalui platform berikut:
+                </p>
+
+                <!-- Social & Contact Action Grid -->
+                <!-- EDIT DI SINI: Ganti placeholder link kontak pribadi Anda -->
+                <div class="flex flex-wrap items-center justify-center gap-4">
+                    
+                    <!-- WhatsApp Link -->
+                    <a href="https://wa.me/NOMOR-ANDA" target="_blank" rel="noopener noreferrer"
+                       class="px-6 py-3.5 rounded-2xl bg-emerald-500 text-slate-950 font-bold text-sm hover:bg-emerald-400 transition-all shadow-lg shadow-emerald-500/20 flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>WhatsApp</span>
+                    </a>
+
+                    <!-- Email Link -->
+                    <a href="mailto:EMAIL-ANDA" 
+                       class="px-6 py-3.5 rounded-2xl glass-card text-slate-200 font-semibold text-sm hover:text-emerald-400 hover:border-emerald-500/40 transition-all flex items-center gap-2">
+                        <i class="fa-regular fa-envelope text-lg"></i>
+                        <span>Email</span>
+                    </a>
+
+                    <!-- GitHub Link -->
+                    <a href="https://github.com/USERNAME-ANDA" target="_blank" rel="noopener noreferrer"
+                       class="px-6 py-3.5 rounded-2xl glass-card text-slate-200 font-semibold text-sm hover:text-emerald-400 hover:border-emerald-500/40 transition-all flex items-center gap-2">
+                        <i class="fa-brands fa-github text-lg"></i>
+                        <span>GitHub</span>
+                    </a>
+
+                    <!-- LinkedIn Link -->
+                    <a href="https://linkedin.com/in/USERNAME-ANDA" target="_blank" rel="noopener noreferrer"
+                       class="px-6 py-3.5 rounded-2xl glass-card text-slate-200 font-semibold text-sm hover:text-emerald-400 hover:border-emerald-500/40 transition-all flex items-center gap-2">
+                        <i class="fa-brands fa-linkedin text-lg"></i>
+                        <span>LinkedIn</span>
+                    </a>
+
+                    <!-- Instagram Link -->
+                    <a href="https://instagram.com/USERNAME-ANDA" target="_blank" rel="noopener noreferrer"
+                       class="px-6 py-3.5 rounded-2xl glass-card text-slate-200 font-semibold text-sm hover:text-emerald-400 hover:border-emerald-500/40 transition-all flex items-center gap-2">
+                        <i class="fa-brands fa-instagram text-lg"></i>
+                        <span>Instagram</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="py-12 border-t border-slate-800/80 bg-navy-900 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+                
+                <!-- EDIT DI SINI: Nama Hak Cipta -->
+                <div>
+                    <p class="text-sm text-slate-400">
+                        © 2026 <span class="text-white font-semibold">IBNU HALDUN</span>. All Rights Reserved.
+                    </p>
+                    <p class="text-xs text-slate-500 mt-1">Built with HTML5, CSS3, Vanilla JS & Tailwind</p>
+                </div>
+
+                <!-- Footer Quick Nav -->
+                <div class="flex items-center gap-6 text-xs text-slate-400 font-medium">
+                    <a href="#home" class="hover:text-emerald-400 transition-colors">Home</a>
+                    <a href="#about" class="hover:text-emerald-400 transition-colors">About</a>
+                    <a href="#projects" class="hover:text-emerald-400 transition-colors">Projects</a>
+                    <a href="#contact" class="hover:text-emerald-400 transition-colors">Contact</a>
+                </div>
+
+                <!-- Back To Top Button -->
+                <a href="#home" aria-label="Back to top" class="w-10 h-10 rounded-xl glass-card border border-slate-700/60 flex items-center justify-center text-slate-300 hover:text-emerald-400 hover:border-emerald-500/50 transition-all">
+                    <i class="fa-solid fa-chevron-up text-sm"></i>
+                </a>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Library JS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+    <!-- Custom JavaScript Logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // 1. Initialize AOS Animations
+            AOS.init({
+                duration: 800,
+                once: true,
+                offset: 100,
+                easing: 'ease-out-cubic'
+            });
+
+            // 2. Mobile Menu Toggle Logic
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+
+            if (mobileMenuBtn && mobileMenu && menuIcon) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                    if (mobileMenu.classList.contains('hidden')) {
+                        menuIcon.className = 'fa-solid fa-bars text-2xl';
+                    } else {
+                        menuIcon.className = 'fa-solid fa-xmark text-2xl';
+                    }
+                });
+
+                // Close mobile menu on link click
+                document.querySelectorAll('.mobile-link').forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                        menuIcon.className = 'fa-solid fa-bars text-2xl';
+                    });
+                });
+            }
+
+            // 3. Project Category Filter Logic
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const projectCards = document.querySelectorAll('.project-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Reset active states
+                    filterBtns.forEach(b => {
+                        b.classList.remove('active', 'bg-emerald-500', 'text-slate-950', 'shadow-md');
+                        b.classList.add('text-slate-400', 'glass-card');
+                    });
+
+                    // Set active style on clicked
+                    btn.classList.add('active', 'bg-emerald-500', 'text-slate-950', 'shadow-md');
+                    btn.classList.remove('text-slate-400', 'glass-card');
+
+                    const filterValue = btn.getAttribute('data-filter');
+
+                    projectCards.forEach(card => {
+                        const categories = card.getAttribute('data-category');
+                        if (filterValue === 'all' || (categories && categories.includes(filterValue))) {
+                            card.style.display = 'flex';
+                            card.classList.add('animate-fadeIn');
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // 4. Counter Number Animation when scrolled into view
+            const counters = document.querySelectorAll('.counter');
+            let counterAnimated = false;
+
+            const animateCounters = () => {
+                counters.forEach(counter => {
+                    const target = +counter.getAttribute('data-target');
+                    const duration = 1500; // ms
+                    const step = Math.ceil(target / (duration / 20));
+                    let current = 0;
+
+                    const timer = setInterval(() => {
+                        current += step;
+                        if (current >= target) {
+                            counter.innerText = target + (target === 100 ? '%' : '+');
+                            clearInterval(timer);
+                        } else {
+                            counter.innerText = current;
+                        }
+                    }, 20);
+                });
+            };
+
+            // Trigger Counter when About Section enters Viewport
+            const aboutSection = document.getElementById('about');
+            if (aboutSection) {
+                const observer = new IntersectionObserver((entries) => {
+                    if (entries[0].isIntersecting && !counterAnimated) {
+                        animateCounters();
+                        counterAnimated = true;
+                    }
+                }, { threshold: 0.3 });
+
+                observer.observe(aboutSection);
+            }
+
+            // 5. Navbar Sticky Scroll Shadow Shadow Logic
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar?.classList.add('shadow-xl', 'bg-navy-900/95');
+                } else {
+                    navbar?.classList.remove('shadow-xl', 'bg-navy-900/95');
+                }
+            });
+
+            // 6. Light / Dark Mode Toggle Logic
+            const themeToggleBtn = document.getElementById('theme-toggle-btn');
+            const themeIcon = document.getElementById('theme-icon');
+
+            // Load theme preference from localStorage or fallback to default dark
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'light') {
+                document.body.classList.add('light-mode');
+                if (themeIcon) themeIcon.className = 'fa-solid fa-moon text-lg text-slate-700';
+            } else {
+                document.body.classList.remove('light-mode');
+                if (themeIcon) themeIcon.className = 'fa-solid fa-sun text-lg text-amber-400';
+            }
+
+            if (themeToggleBtn && themeIcon) {
+                themeToggleBtn.addEventListener('click', () => {
+                    document.body.classList.toggle('light-mode');
+                    const isLight = document.body.classList.contains('light-mode');
+
+                    if (isLight) {
+                        themeIcon.className = 'fa-solid fa-moon text-lg text-slate-700';
+                        localStorage.setItem('theme', 'light');
+                    } else {
+                        themeIcon.className = 'fa-solid fa-sun text-lg text-amber-400';
+                        localStorage.setItem('theme', 'dark');
+                    }
+                });
+            }
+
+        });
+    </script>
+</body>
+</html>
